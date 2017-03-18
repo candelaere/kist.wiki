@@ -10,7 +10,7 @@ achtekant      buiten (300x580x3)P
 
 onderkant             (414x574x6)T
 
-deksel         buiten (420x580x3)  
+deksel         buiten (420x580x3)P  
 deksel         midden (420x580x3)  
 deksel         binnen (402x562x3)  
 
