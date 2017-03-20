@@ -43,6 +43,6 @@ P = Patroon
 
     610x1220x18 (€10)
     610x1220x12 (€8)
-    610x1220x6  (€6) (! hardere mdf)
-    610x1220x3  (€3) (! hardere mdf)
+    610x1220x6  (€6) (! hardere mdf)      <--- is 6
+    610x1220x3  (€3) (! hardere mdf)      <--- is 3
 
