@@ -1,4 +1,4 @@
-##betaald Karel
+## Betaald Karel
 * planken:  x€
 * olieverf: 
 * houtlijm: 
@@ -7,7 +7,7 @@
 
 Totaal karel: 
 
-##Betaald Pieter
+## Betaald Pieter
 * Lidgeld Buda: 12€
 * reserveringen Buda:
 
