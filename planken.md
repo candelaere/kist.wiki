@@ -1,3 +1,5 @@
+## platen nodig
+
     links  zijkant binnen (300x414x6)T   
     rechts zijkant binnen (300x414x6)T   
     links  zijkant buiten (300x414x3)P   
@@ -16,3 +18,31 @@
 
 T = Tanden
 P = Patroon
+
+
+ * * * * * 
+
+## mdf platen winkels
+### Hubo
+    1220x1220x8  (€13,29)
+    1220x 610x8  (€ 4,79)
+    1220x 610x12
+    1220x 610x18
+    2240x1220x9  (€16,95) 
+
+### Gamma
+    1220x610x2,5  (€2,54) (! hardere mdf)
+    1220x610x3,94 (€4,89) (≃4mm) (! hardere mdf)
+    hier ook in 8, 12 en 18 mm niet opgeschreven
+
+### Brico
+    2440x1220x8  (€19)
+    2440x1220x6  (€15)   <--- is 6
+    2440x1220x12 (€20)
+    2440x1220x18 (€26)
+
+    610x1220x18 (€10)
+    610x1220x12 (€8)
+    610x1220x6  (€6) (! hardere mdf)
+    610x1220x3  (€3) (! hardere mdf)
+
