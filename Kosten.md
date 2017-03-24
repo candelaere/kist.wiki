@@ -1,5 +1,5 @@
 ## Betaald Karel
-* planken:  x€
+* planken:  22€
 * olieverf: 
 * houtlijm: 
 * klemmen: 
