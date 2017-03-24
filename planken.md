@@ -46,3 +46,11 @@ P = Patroon
     610x1220x6  (€6) (! hardere mdf)      <--- is 6
     610x1220x3  (€3) (! hardere mdf)      <--- is 3
 
+ * * * * * 
+
+Twee keer 610x1220x6
+Drie keer 610x1220x3
+
+Alle vijf verzagen in 600x450 + 600x450 + 600x320
+
+ * * * * * 
