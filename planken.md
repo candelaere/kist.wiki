@@ -1,14 +1,14 @@
 ## platen nodig
 
-    links  zijkant binnen (300x414x6)T   
-    rechts zijkant binnen (300x414x6)T   
-    links  zijkant buiten (300x414x3)P   
-    rechts zijkant buiten (300x414x3)P  
+    links  zijkant binnen (280x414x6)T   
+    rechts zijkant binnen (280x414x6)T   
+    links  zijkant buiten (280x414x3)P   
+    rechts zijkant buiten (280x414x3)P  
 
-    voorkant       binnen (300x574x6)T  
-    achtekant      binnen (300x574x6)T  
-    voorkant       buiten (300x580x3)P  
-    achtekant      buiten (300x580x3)P  
+    voorkant       binnen (280x574x6)T  
+    achtekant      binnen (280x574x6)T  
+    voorkant       buiten (280x580x3)P  
+    achtekant      buiten (280x580x3)P  
 
     onderkant             (414x574x6)T
 
