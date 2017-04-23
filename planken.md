@@ -1,24 +1,45 @@
 ## platen nodig
 
-    links  zijkant binnen (280x414x6)T   
-    rechts zijkant binnen (280x414x6)T   
-    links  zijkant buiten (280x414x3)P   
-    rechts zijkant buiten (280x414x3)P  
+    links  zijkant binnen (300x200x6)T   
+    rechts zijkant binnen (300x200x6)T   
+    links  zijkant buiten (300x200x3)P   
+    rechts zijkant buiten (300x200x3)P  
 
-    voorkant       binnen (280x574x6)T  
-    achtekant      binnen (280x574x6)T  
-    voorkant       buiten (280x580x3)P  
-    achtekant      buiten (280x580x3)P  
+    voorkant       binnen (200x400x6)T  
+    achtekant      binnen (200x400x6)T  
+    voorkant       buiten (200x406x3)P  
+    achtekant      buiten (200x406x3)P  
 
-    onderkant             (414x574x6)T
+    onderkant             (300x400x6)T
 
-    deksel         buiten (420x580x3)P  
-    deksel         midden (420x580x3)  
-    deksel         binnen (402x562x3)  
+    deksel         buiten (306x406x3)P  
+    deksel         midden (306x406x3)  
+    deksel         binnen (288x388x3)  
 
 T = Tanden
 P = Patroon
 
+ * * * * * 
+
+#Dikke versie
+    links  zijkant binnen (300x200x8)T   
+    rechts zijkant binnen (300x200x8)T   
+    links  zijkant buiten (300x200x3)P   
+    rechts zijkant buiten (300x200x3)P  
+
+    voorkant       binnen (200x400x8)T  
+    achtekant      binnen (200x400x8)T  
+    voorkant       buiten (200x406x3)P  
+    achtekant      buiten (200x406x3)P  
+
+    onderkant             (300x400x8)T
+
+    deksel         buiten (306x406x3)P  
+    deksel         midden (306x406x3)  
+    deksel         binnen (288x388x3)  
+
+T = Tanden
+P = Patroon
 
  * * * * * 
 
